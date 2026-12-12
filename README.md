@@ -1,5 +1,7 @@
 # FMT Kladblok
 
+Open na uitpakken eerst `lees-dit-eerst.txt` voor de korte startuitleg.
+
 **Een plek voor je volgende idee: schrijf, plak en download je tekst.**
 
 ![Zo ziet FMT Kladblok eruit: een notitie schrijven en bewaren](docs/kladblok.png)
@@ -82,3 +84,7 @@ Ik maakte dit met AI omdat ik het zelf nodig had. Ik ben geen programmeur en gee
 Code en documentatie: [MIT](LICENSE). FMT-naam en iconen: [merkvoorwaarden](docs/MERKVOORWAARDEN.md). Je hoeft eigen wijzigingen niet terug te geven.
 
 Voor gevorderden: de oudere Mac-menubalkapp staat in `Sources/` en bouw je met `zsh bouw.sh`. De controles draai je met Node.js 22, `npm ci`, `npx playwright install chromium` en `npm test`.
+
+## Verpakken
+
+Neem bij iedere download `lees-dit-eerst.txt` mee naast `index.html`. Deze browseruitgave heeft geen apart bronverpakscript; de ZIP wordt samengesteld uit de gebruiksbestanden.

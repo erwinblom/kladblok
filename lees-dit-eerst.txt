@@ -1,0 +1,56 @@
+FMT KLADBLOK — LEES DIT EERST
+
+Een eenvoudige plek om een titel en tekst te schrijven, te plakken en te downloaden.
+Geen installatie, geen account en geen synchronisatie met een server.
+
+Ik maakte dit met AI omdat ik het zelf nodig heb. Gebruik het zoals het is,
+of neem het als vertrekpunt voor je eigen versie.
+
+BEGINNEN
+
+1. Pak de hele ZIP uit in een vaste map op je computer.
+2. Open index.html in Chrome of Edge. De browser is alles wat je nodig hebt.
+3. Typ een titel en wat tekst. Elke wijziging wordt vanzelf bewaard in je browser.
+4. Maak een bladwijzer om hetzelfde kladblok later terug te vinden.
+
+BEWAREN EN TERUGVINDEN
+
+Je klad staat alleen in de opslag van deze browser op deze computer. Gebruik
+steeds dezelfde browser, hetzelfde profiel en dezelfde map. Sluit en heropen
+hetzelfde index.html om je tekst terug te vinden.
+
+Automatisch bewaren is geen back-up. Browsergegevens wissen, privémodus of de
+map verplaatsen kan je klad verwijderen. Download tekst die je wilt behouden.
+Er is één klad tegelijk; niets wordt tussen apparaten of browsers gesynchroniseerd.
+
+JE TEKST GEBRUIKEN
+
+- Download als tekst (.txt) of Markdown (.md). Bij Markdown wordt je titel de kop.
+- Open de download om te controleren dat je tekst compleet is.
+- Kopieer alles zet titel en tekst op het klembord. Lukt dat niet, selecteer dan
+  je tekst en gebruik Ctrl+C op Windows/Linux of ⌘C op de Mac.
+- Wis vraagt bevestiging. Herstel gewist klad werkt tijdens dezelfde sessie.
+
+Je uitvoer bevat jouw tekst, zonder toegevoegde FMT-regels.
+
+EEN EIGEN VERSIE MAKEN
+
+De hele browserapp staat in index.html. Maak eerst een kopie van de uitgepakte
+map en houd de werkende versie apart. Lees AGENTS.md en README.md. Bovenaan in
+de code staan instellingen voor kleuren en letters; verderop voor naam en logo.
+
+Je kunt de kopie openen in bijvoorbeeld Codex of Claude Code, of een AI-chat de
+bestanden index.html en AGENTS.md geven. Vraag één concrete wijziging en controleer
+daarna schrijven, sluiten, heropenen en downloaden. Een gewone chat verandert je
+bestanden niet vanzelf; vraag zo nodig het complete aangepaste index.html terug.
+Deel geen privénotities, sleutels of wachtwoorden.
+
+BRON, HULP EN VOORWAARDEN
+
+Uitgebreide uitleg: README.md.
+Bron en problemen melden: https://github.com/erwinblom/kladblok
+
+Code en documentatie: LICENSE. De FMT-naam en iconen hebben afzonderlijke
+merkvoorwaarden in docs/MERKVOORWAARDEN.md. Voor eigen gebruik hoef je niets te
+hernoemen; gebruik voor het verspreiden van een eigen versie een eigen naam en
+logo. De oudere Mac-bron in de repository is niet nodig voor deze browserapp.
